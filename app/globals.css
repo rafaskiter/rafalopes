@@ -6,7 +6,7 @@
  * Fontes: Corben (display) + Urbanist (texto).                         *
  * ------------------------------------------------------------------ */
 :root {
-  --bg: #e4f6f9; /* canvas (azul-gelo claro) */
+  --bg: #ffffff; /* canvas (branco) */
   --bg-elevated: #ffffff; /* surface */
   --surface: #fbfdef; /* cream claro */
   --ink: #100325; /* azul-escuro: títulos, bandas escuras */
@@ -14,7 +14,7 @@
   --ink-soft: #333333; /* parágrafos (cinza escuro) */
   --muted: #333333; /* parágrafos / texto secundário (cinza escuro) */
   --faint: #8a8a8a; /* metadados / labels pequenos */
-  --line: #d3e0e2; /* borda — mesmo matiz do canvas, para não puxar amarelo */
+  --line: #e6e6e8; /* borda neutra sobre o canvas branco */
   --accent: #ff5c8a; /* coral-pink (eyebrows / detalhes) */
   --acid: #c8ff00; /* verde-ácido (botões sobre fundo escuro) */
   --acid-hover: #b6ec00; /* hover do botão */
