@@ -81,6 +81,8 @@ export interface CaseBlock {
     tone: string;
     mediaPosition?: "right" | "below";
     chips?: string[];
+    /** Mostra as imagens com moldura de celular. */
+    device?: boolean;
   };
   /** Layout "palette": cores da marca. */
   palette?: { name: string; hex: string }[];

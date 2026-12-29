@@ -110,10 +110,10 @@ export const projects: Project[] = [
           { title: "Seu registro, sua escolha.", description: "Confira a selfie antes de salvar. Dá para trocá-la até o fim do dia." },
         ],
         media: [
-          { seed: "facelapse-camera", src: "/cases/facelapse/camera.png", alt: "Câmera do app com guia facial oval e linha dos olhos", fit: "cover" },
-          { seed: "facelapse-revisao", src: "/cases/facelapse/revisao.png", alt: "Tela de revisão com os botões Tirar outra e Usar foto", fit: "contain" },
+          { seed: "facelapse-app-camera", src: "/cases/facelapse/app-camera.webp", alt: "Câmera do app com guia facial oval e linha dos olhos", fit: "contain" },
+          { seed: "facelapse-app-revisao", src: "/cases/facelapse/app-revisao.webp", alt: "Tela de revisão com os botões Tirar outra e Usar foto", fit: "contain" },
         ],
-        panel: { tone: "#b8a0ff" },
+        panel: { tone: "#b8a0ff", device: true },
       },
       {
         id: "habito",
@@ -124,9 +124,10 @@ export const projects: Project[] = [
           "Um lembrete diário, no horário que você escolher, ajuda a manter a rotina. O calendário mostra os dias vividos e os emblemas celebram o progresso.",
         ],
         media: [
-          { seed: "facelapse-home", src: "/cases/facelapse/home-conquistas.png", alt: "Tela inicial com a selfie do dia e a tela de conquistas", fit: "contain" },
+          { seed: "facelapse-app-inicio", src: "/cases/facelapse/app-inicio.webp", alt: "Tela inicial com a selfie do dia, a semana e a sequência de dias", fit: "contain" },
+          { seed: "facelapse-app-conquistas", src: "/cases/facelapse/app-conquistas.webp", alt: "Tela de conquistas, com quatro emblemas desbloqueados", fit: "contain" },
         ],
-        panel: { tone: "#e6fa58", chips: ["First Frame", "Week in Motion", "One Month", "100 Frames"] },
+        panel: { tone: "#e6fa58", device: true, chips: ["First Frame", "Week in Motion", "One Month", "100 Frames"] },
       },
       {
         id: "diario",
@@ -136,10 +137,10 @@ export const projects: Project[] = [
           "Revisite as selfies por data ou em uma galeria visual.",
         ],
         media: [
-          { seed: "facelapse-hist", src: "/cases/facelapse/historico.png", alt: "Histórico em calendário e em grade", fit: "contain" },
-          { seed: "facelapse-polaroids-azul", src: "/cases/facelapse/polaroids-azul.png", alt: "Polaroids dos dias 2, 5 e 7", fit: "cover" },
+          { seed: "facelapse-app-historico", src: "/cases/facelapse/app-historico.webp", alt: "Histórico em calendário, com uma selfie por dia", fit: "contain" },
+          { seed: "facelapse-app-historico-grade", src: "/cases/facelapse/app-historico-grade.webp", alt: "Histórico em grade, com as selfies por data", fit: "contain" },
         ],
-        panel: { tone: "#a9d5fb" },
+        panel: { tone: "#a9d5fb", device: true },
       },
       {
         id: "video",
@@ -150,9 +151,17 @@ export const projects: Project[] = [
           "Escolha as fotos e a duração. A duração é dividida igualmente entre as selfies, e depois é só salvar ou compartilhar.",
         ],
         media: [
-          { seed: "facelapse-video-pronto", src: "/cases/facelapse/video-pronto.png", alt: "Fotos em sequência ao lado da tela Seu vídeo está pronto", fit: "cover" },
+          { seed: "facelapse-app-criar-video", src: "/cases/facelapse/app-criar-video.webp", alt: "Tela Criar vídeo com a escolha de fotos e duração", fit: "contain" },
+          { seed: "facelapse-app-video-pronto", src: "/cases/facelapse/app-video-pronto.webp", alt: "Tela Seu vídeo está pronto, com as opções Compartilhar e Salvar no celular", fit: "contain" },
         ],
-        panel: { tone: "#fff5e3", mediaPosition: "below", chips: ["15 s", "30 s", "45 s", "60 s"] },
+        panel: { tone: "#fff5e3", chips: ["15 s", "30 s", "45 s", "60 s"], device: true },
+      },
+      {
+        id: "video-cena",
+        layout: "wide-media",
+        media: [
+          { seed: "facelapse-video-cena", src: "/cases/facelapse/video-pronto.png", alt: "Fotos em sequência ao lado da tela Seu vídeo está pronto", ratio: "21/9", fit: "cover" },
+        ],
       },
       {
         id: "fecho",

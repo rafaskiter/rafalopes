@@ -110,10 +110,10 @@ export const projects: Project[] = [
           { title: "Your record, your choice.", description: "Check the selfie before saving. You can swap it until the end of the day." },
         ],
         media: [
-          { seed: "facelapse-camera", src: "/cases/facelapse/camera.png", alt: "The app camera with an oval face guide and eye line", fit: "cover" },
-          { seed: "facelapse-revisao", src: "/cases/facelapse/revisao.png", alt: "Review screen with Retake and Use photo buttons", fit: "contain" },
+          { seed: "facelapse-app-camera", src: "/cases/facelapse/app-camera.webp", alt: "The app camera with an oval face guide and eye line", fit: "contain" },
+          { seed: "facelapse-app-revisao", src: "/cases/facelapse/app-revisao.webp", alt: "Review screen with Retake and Use photo buttons", fit: "contain" },
         ],
-        panel: { tone: "#b8a0ff" },
+        panel: { tone: "#b8a0ff", device: true },
       },
       {
         id: "habito",
@@ -124,9 +124,10 @@ export const projects: Project[] = [
           "A daily reminder, at a time you choose, helps keep the routine. The calendar shows the days lived and the badges celebrate progress.",
         ],
         media: [
-          { seed: "facelapse-home", src: "/cases/facelapse/home-conquistas.png", alt: "Home screen with today's selfie and the achievements screen", fit: "contain" },
+          { seed: "facelapse-app-inicio", src: "/cases/facelapse/app-inicio.webp", alt: "Home screen with today's selfie, the week and the day streak", fit: "contain" },
+          { seed: "facelapse-app-conquistas", src: "/cases/facelapse/app-conquistas.webp", alt: "Achievements screen with four unlocked badges", fit: "contain" },
         ],
-        panel: { tone: "#e6fa58", chips: ["First Frame", "Week in Motion", "One Month", "100 Frames"] },
+        panel: { tone: "#e6fa58", device: true, chips: ["First Frame", "Week in Motion", "One Month", "100 Frames"] },
       },
       {
         id: "diario",
@@ -136,10 +137,10 @@ export const projects: Project[] = [
           "Revisit your selfies by date or in a visual gallery.",
         ],
         media: [
-          { seed: "facelapse-hist", src: "/cases/facelapse/historico.png", alt: "History in calendar and grid views", fit: "contain" },
-          { seed: "facelapse-polaroids-azul", src: "/cases/facelapse/polaroids-azul.png", alt: "Polaroids from days 2, 5 and 7", fit: "cover" },
+          { seed: "facelapse-app-historico", src: "/cases/facelapse/app-historico.webp", alt: "History in calendar view, one selfie per day", fit: "contain" },
+          { seed: "facelapse-app-historico-grade", src: "/cases/facelapse/app-historico-grade.webp", alt: "History in grid view, selfies by date", fit: "contain" },
         ],
-        panel: { tone: "#a9d5fb" },
+        panel: { tone: "#a9d5fb", device: true },
       },
       {
         id: "video",
@@ -150,9 +151,17 @@ export const projects: Project[] = [
           "Choose the photos and the length. The duration is split evenly across the selfies, and then you just save or share.",
         ],
         media: [
-          { seed: "facelapse-video-pronto", src: "/cases/facelapse/video-pronto.png", alt: "Photos in sequence next to the Your video is ready screen", fit: "cover" },
+          { seed: "facelapse-app-criar-video", src: "/cases/facelapse/app-criar-video.webp", alt: "Create video screen with photo and duration options", fit: "contain" },
+          { seed: "facelapse-app-video-pronto", src: "/cases/facelapse/app-video-pronto.webp", alt: "Your video is ready screen with Share and Save to phone options", fit: "contain" },
         ],
-        panel: { tone: "#fff5e3", mediaPosition: "below", chips: ["15 s", "30 s", "45 s", "60 s"] },
+        panel: { tone: "#fff5e3", chips: ["15 s", "30 s", "45 s", "60 s"], device: true },
+      },
+      {
+        id: "video-cena",
+        layout: "wide-media",
+        media: [
+          { seed: "facelapse-video-cena", src: "/cases/facelapse/video-pronto.png", alt: "Photos in sequence next to the Your video is ready screen", ratio: "21/9", fit: "cover" },
+        ],
       },
       {
         id: "fecho",

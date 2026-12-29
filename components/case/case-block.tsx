@@ -257,6 +257,8 @@ export function CaseBlock({
               className={cn(
                 "h-auto min-w-0 flex-1",
                 m.fit === "cover" ? "rounded-2xl sm:rounded-3xl" : "",
+                block.panel?.device &&
+                  "rounded-[1.3rem] border-[3px] border-[#12110f] shadow-[0_24px_50px_-20px_rgba(0,0,0,0.45)] sm:rounded-[2rem] sm:border-4",
                 media.length === 1 && !below && "max-w-md lg:max-w-none",
               )}
             />
