@@ -150,22 +150,9 @@ export const projects: Project[] = [
           "Choose the photos and the length. The duration is split evenly across the selfies, and then you just save or share.",
         ],
         media: [
-          { seed: "facelapse-criar", src: "/cases/facelapse/criar-video.png", alt: "Create video screen with photo and duration options", fit: "contain" },
+          { seed: "facelapse-video-pronto", src: "/cases/facelapse/video-pronto.png", alt: "Photos in sequence next to the Your video is ready screen", fit: "cover" },
         ],
-        panel: { tone: "#fff5e3", chips: ["15 s", "30 s", "45 s", "60 s"] },
-      },
-      {
-        id: "video-pronto",
-        layout: "wide-media",
-        media: [
-          {
-            seed: "facelapse-video-pronto",
-            src: "/cases/facelapse/video-pronto.png",
-            alt: "Photos in sequence next to the Your video is ready screen",
-            ratio: "21/9",
-            fit: "cover",
-          },
-        ],
+        panel: { tone: "#fff5e3", mediaPosition: "below", chips: ["15 s", "30 s", "45 s", "60 s"] },
       },
       {
         id: "fecho",

@@ -150,22 +150,9 @@ export const projects: Project[] = [
           "Escolha as fotos e a duração. A duração é dividida igualmente entre as selfies, e depois é só salvar ou compartilhar.",
         ],
         media: [
-          { seed: "facelapse-criar", src: "/cases/facelapse/criar-video.png", alt: "Tela Criar vídeo com a escolha de fotos e duração", fit: "contain" },
+          { seed: "facelapse-video-pronto", src: "/cases/facelapse/video-pronto.png", alt: "Fotos em sequência ao lado da tela Seu vídeo está pronto", fit: "cover" },
         ],
-        panel: { tone: "#fff5e3", chips: ["15 s", "30 s", "45 s", "60 s"] },
-      },
-      {
-        id: "video-pronto",
-        layout: "wide-media",
-        media: [
-          {
-            seed: "facelapse-video-pronto",
-            src: "/cases/facelapse/video-pronto.png",
-            alt: "Fotos em sequência ao lado da tela Seu vídeo está pronto",
-            ratio: "21/9",
-            fit: "cover",
-          },
-        ],
+        panel: { tone: "#fff5e3", mediaPosition: "below", chips: ["15 s", "30 s", "45 s", "60 s"] },
       },
       {
         id: "fecho",
