@@ -984,11 +984,13 @@ export function getNextProject(slug: string): Project {
 /**
  * Itens da galeria flutuante do hero: os covers dos cases.
  */
-export const galleryItems: GalleryItem[] = projects.map((p) => ({
-  seed: p.cover.seed,
-  title: p.title,
-  category: p.category,
-  year: p.year,
-  description: p.summary,
-  src: p.card?.src,
-}));
+export const galleryItems: GalleryItem[] = projects
+  .filter((p) => p.slug !== "assis-holding")
+  .map((p) => ({
+    seed: p.cover.seed,
+    title: p.title,
+    category: p.category,
+    year: p.year,
+    description: p.summary,
+    src: p.card?.src,
+  }));

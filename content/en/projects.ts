@@ -1058,11 +1058,13 @@ export function getNextProject(slug: string): Project {
 }
 
 /** Floating gallery items in the hero: the case covers. */
-export const galleryItems: GalleryItem[] = projects.map((p) => ({
-  seed: p.cover.seed,
-  title: p.title,
-  category: p.category,
-  year: p.year,
-  description: p.summary,
-  src: p.card?.src,
-}));
+export const galleryItems: GalleryItem[] = projects
+  .filter((p) => p.slug !== "assis-holding")
+  .map((p) => ({
+    seed: p.cover.seed,
+    title: p.title,
+    category: p.category,
+    year: p.year,
+    description: p.summary,
+    src: p.card?.src,
+  }));
