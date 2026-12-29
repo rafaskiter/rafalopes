@@ -6,6 +6,175 @@ import type { GalleryItem, Project } from "@/types";
  * componentes de case renderizam de forma genérica.
  */
 export const projects: Project[] = [
+  // 0 — FaceLapse (projeto autoral) [App mobile] -----------------------------
+  {
+    slug: "facelapse",
+    title: "FaceLapse",
+    client: "Projeto autoral",
+    category: "UX Design",
+    type: "produto",
+    year: 2026,
+    featured: true,
+    summary:
+      "App de diário visual: uma selfie por dia que, com o tempo, vira um timelapse da sua própria história.",
+    intro:
+      "O tempo passa e a gente muda aos poucos, sem perceber. O FaceLapse transforma um gesto simples em um registro de quem você foi e de quem está se tornando.",
+    role: ["Product Designer", "UX/UI Design", "Branding"],
+    services: ["Estratégia de produto", "UX/UI Design", "Identidade Visual", "App iOS e Android"],
+    cover: {
+      seed: "facelapse-cover",
+      src: "/cases/facelapse/cover.png",
+      alt: "Dois celulares mostrando o app FaceLapse: a tela inicial com a selfie do dia e a câmera com a guia facial",
+      ratio: "16/9",
+      fit: "cover",
+      category: "UX Design",
+    },
+    card: {
+      seed: "facelapse-card",
+      src: "/cases/facelapse/cover.png",
+      alt: "App FaceLapse em dois celulares sobre pedestais laranja e lilás",
+      fit: "cover",
+      category: "UX Design",
+    },
+    color: "#ff4e27",
+    blocks: [
+      {
+        id: "resumo",
+        layout: "text",
+        eyebrow: "Resumo",
+        heading: "Uma foto. Todo dia.",
+        body: [
+          "O FaceLapse é um diário visual pessoal. A pessoa registra uma selfie por dia e, depois de meses ou anos, transforma essa coleção em um vídeo que deixa visível o que passa despercebido no cotidiano.",
+          "Esse é um projeto autoral, e eu cuidei dele de ponta a ponta: o conceito do produto, a experiência no celular e a identidade visual.",
+        ],
+      },
+      {
+        id: "ideia",
+        layout: "wide-media",
+        eyebrow: "A ideia",
+        heading: "O tempo passa. Você muda.",
+        body: [
+          "As mudanças acontecem aos poucos, então a gente raramente nota. A proposta é simples: sem filtros de transformação, só uma memória de cada momento.",
+          "O produto incentiva constância e memória, nunca julgamento de aparência. Por isso o tom de voz é acolhedor: “Sua selfie de hoje”, “Mais um dia da sua história”.",
+        ],
+        media: [
+          {
+            seed: "facelapse-ideia",
+            src: "/cases/facelapse/ideia.png",
+            alt: "Prancha “O tempo passa. Você muda.”: mulher tirando uma selfie e três polaroids dos dias 1, 2 e 4",
+            ratio: "3/4",
+            fit: "contain",
+          },
+        ],
+      },
+      {
+        id: "numeros",
+        layout: "metrics",
+        metrics: [
+          { value: "1", label: "Selfie por dia, sem captura retroativa" },
+          { value: "4", label: "Áreas no app: Início, Histórico, Vídeo e Perfil" },
+          { value: "8", label: "Conquistas para celebrar a constância" },
+        ],
+      },
+      {
+        id: "identidade",
+        layout: "wide-media",
+        eyebrow: "Identidade visual",
+        heading: "Uma marca com vida",
+        body: [
+          "A direção é um neobrutalismo amigável: formas chapadas, alto contraste e recortes assimétricos. O símbolo nasce de frames deslocados, com um olhar humano no centro, e a geometria do frame vira o grafismo de todo o sistema.",
+          "A paleta junta o laranja da ação de captura, o preto dos contornos, o creme das superfícies e três cores de apoio (lilás, lima e azul) para dar ritmo aos cards.",
+        ],
+        media: [
+          {
+            seed: "facelapse-identidade",
+            src: "/cases/facelapse/identidade.png",
+            alt: "Identidade do FaceLapse: símbolo em 3D, logotipo, tipografia e paleta de seis cores",
+            ratio: "3/4",
+            fit: "contain",
+          },
+        ],
+      },
+      {
+        id: "captura-principios",
+        layout: "list",
+        eyebrow: "Captura",
+        heading: "Menos passos, mais presença",
+        list: [
+          {
+            title: "Guia facial",
+            description: "Oval, linha dos olhos e eixo vertical padronizam o enquadramento para um timelapse fluido.",
+          },
+          {
+            title: "Revisão antes de salvar",
+            description: "“Usar foto” ou “Tirar outra”. Dá para trocar a selfie até o fim do mesmo dia.",
+          },
+          {
+            title: "Sem pressão",
+            description: "Fotos de dias anteriores não são substituídas, e a interface nunca avalia a aparência.",
+          },
+        ],
+      },
+      {
+        id: "captura",
+        layout: "wide-media",
+        media: [
+          {
+            seed: "facelapse-captura",
+            src: "/cases/facelapse/captura.png",
+            alt: "Fluxo de captura: câmera com guia facial e tela de revisão “Sua selfie de hoje”",
+            ratio: "3/4",
+            fit: "contain",
+          },
+        ],
+      },
+      {
+        id: "habito",
+        layout: "wide-media",
+        eyebrow: "Hábito e memória",
+        heading: "O que você vive, fica",
+        body: [
+          "Um lembrete diário no horário que a pessoa escolher mantém a rotina. O calendário mostra os dias vividos, o histórico vira uma galeria e as conquistas celebram o progresso, como First Frame, Week in Motion e 100 Frames.",
+          "O objetivo é um registro pessoal, não uma comparação com ninguém.",
+        ],
+        media: [
+          {
+            seed: "facelapse-habito",
+            src: "/cases/facelapse/habito.png",
+            alt: "Telas de início, conquistas e histórico em calendário e grade, com o lembrete diário às 20:00",
+            ratio: "3/4",
+            fit: "contain",
+          },
+        ],
+      },
+      {
+        id: "video",
+        layout: "wide-media",
+        eyebrow: "Timelapse",
+        heading: "Anos em segundos",
+        body: [
+          "A pessoa escolhe as fotos e a duração do vídeo: 15, 30, 45 ou 60 segundos, dividida igualmente entre as selfies. No fim, é só salvar no celular ou compartilhar.",
+        ],
+        media: [
+          {
+            seed: "facelapse-video",
+            src: "/cases/facelapse/video.png",
+            alt: "Tela “Criar vídeo” com a escolha de duração e a tela “Seu vídeo está pronto”",
+            ratio: "3/4",
+            fit: "contain",
+          },
+        ],
+      },
+      {
+        id: "fecho",
+        layout: "quote",
+        quote: {
+          text: "Cada selfie conta, mas o progresso não tem pressa.",
+        },
+      },
+    ],
+  },
+
   // 1 — Olho Mágico (Porto Seguro) ------------------------------------------
   {
     slug: "olho-magico",
