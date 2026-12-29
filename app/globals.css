@@ -179,3 +179,24 @@
     scroll-behavior: auto !important;
   }
 }
+
+
+/* Fontes do app FaceLapse, usadas só nos specimens do case (carregam sob demanda). */
+@font-face {
+  font-family: "FL Golos";
+  src: url("/fonts/facelapse/golos-text-latin-900-normal.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FL Space Grotesk";
+  src: url("/fonts/facelapse/space-grotesk-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "FL Plex Mono";
+  src: url("/fonts/facelapse/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

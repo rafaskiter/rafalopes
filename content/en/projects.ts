@@ -78,7 +78,7 @@ export const projects: Project[] = [
         eyebrow: "Visual identity",
         heading: "A brand with life.",
         body: [
-          "The geometry of the frame, the human gaze and contrast shape an identity that changes with you. The symbol is built from offset frames with an eye at the center, and the same cut-out becomes the graphic language of the whole system.",
+          "The geometry of the frame, the human gaze and contrast shape an identity that changes with you.",
         ],
         media: [
           { seed: "facelapse-marca", src: "/cases/facelapse/marca-3d.png", alt: "The FaceLapse symbol in 3D on a lime podium, next to polaroids", fit: "cover" },
@@ -86,16 +86,56 @@ export const projects: Project[] = [
         panel: { tone: "#fff5e3" },
       },
       {
+        id: "marca-criacao",
+        layout: "panel",
+        eyebrow: "Brand creation",
+        heading: "Two frames and a gaze.",
+        body: [
+          "The symbol combines two ideas: photo frames slightly offset, like the sequence of a timelapse, and an eye at the center, to remind you that the person in it is you.",
+          "The logotype is blocky and extra bold, with a sticker-like feel, so it sits well with flat shapes and high contrast.",
+        ],
+        media: [
+          { seed: "facelapse-lockup", src: "/cases/facelapse/logo-lockup.webp", alt: "FaceLapse logotype: symbol of offset frames with an eye, next to the name", fit: "contain" },
+        ],
+        panel: { tone: "#fff5e3", mediaPosition: "below", chips: ["25% clear space", "Symbol legible down to 24 px", "No outlines, shadows or 3D effects"] },
+      },
+      {
         id: "paleta",
         layout: "palette",
+        eyebrow: "Colors",
+        heading: "Six colors, each with a job.",
         palette: [
-          { name: "Vermilion", hex: "#FF4E27" },
-          { name: "Ink Black", hex: "#12110F" },
-          { name: "Warm Cream", hex: "#FFF5E3" },
-          { name: "Electric Lilac", hex: "#B8A0FF" },
-          { name: "Acid Lime", hex: "#E6FA58" },
-          { name: "Sky Blue", hex: "#A9D5FB" },
+          { name: "Lapse Orange", hex: "#FF4E27", role: "Brand and capture action" },
+          { name: "Black Frame", hex: "#12110F", role: "Text, outlines and navigation" },
+          { name: "Soft Cream", hex: "#FFF5E3", role: "Surface base" },
+          { name: "Digital Lilac", hex: "#B8A0FF", role: "Progress and info cards" },
+          { name: "Acid Lime", hex: "#E6FA58", role: "Achievements and success" },
+          { name: "Sky Blue", hex: "#A9D5FB", role: "History and editorial support" },
         ],
+      },
+      {
+        id: "tipografia",
+        layout: "specimens",
+        eyebrow: "Typography",
+        heading: "Presence in the headlines, light reading in the interface.",
+        specimens: [
+          { name: "Golos Text Black", role: "Titles and numbers", sample: "One photo. Every day.", family: "'FL Golos', sans-serif", weight: 900 },
+          { name: "Space Grotesk", role: "Interface", sample: "Your selfie today", family: "'FL Space Grotesk', sans-serif", weight: 500 },
+          { name: "IBM Plex Mono", role: "Dates and counters", sample: "Day 143 · Dec 29, 2026", family: "'FL Plex Mono', monospace", weight: 400 },
+        ],
+      },
+      {
+        id: "pictogramas",
+        layout: "panel",
+        eyebrow: "Pictograms",
+        heading: "Icons born from the symbol.",
+        body: [
+          "The offset frames become the base of the main pictograms. Navigation icons stay simple, single-stroke, so the interface remains legible.",
+        ],
+        media: [
+          { seed: "facelapse-pictos", src: "/cases/facelapse/pictogramas.webp", alt: "Four pictograms: camera, photo gallery, playback and streak flame", fit: "contain" },
+        ],
+        panel: { tone: "#fff5e3", chips: ["Capture", "Gallery", "Playback", "Streak"] },
       },
       {
         id: "captura",

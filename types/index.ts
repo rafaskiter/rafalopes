@@ -61,7 +61,8 @@ export type CaseBlockLayout =
   | "list"
   | "icons"
   | "panel"
-  | "palette";
+  | "palette"
+  | "specimens";
 
 /** Bloco genérico de conteúdo de um case — renderizado pelos componentes de case. */
 export interface CaseBlock {
@@ -85,7 +86,9 @@ export interface CaseBlock {
     device?: boolean;
   };
   /** Layout "palette": cores da marca. */
-  palette?: { name: string; hex: string }[];
+  palette?: { name: string; hex: string; role?: string }[];
+  /** Layout "specimens": amostras tipográficas. */
+  specimens?: { name: string; role: string; sample: string; family: string; weight: number }[];
 }
 
 export interface Project {

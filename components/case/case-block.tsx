@@ -331,15 +331,64 @@ export function CaseBlock({
     case "palette":
       return (
         <Container className="py-3 sm:py-4">
+          {(block.heading || block.body) && (
+            <div className="mb-8 max-w-3xl pt-6">
+              <BlockHeading block={block} />
+              <div className="mt-5">
+                <Body body={block.body} />
+              </div>
+            </div>
+          )}
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
             {block.palette?.map((c, i) => (
               <Reveal key={c.hex} delay={0.04 * i}>
                 <div
-                  className="flex aspect-[4/5] flex-col justify-between rounded-2xl border border-black/10 p-4 sm:aspect-square"
+                  className="flex aspect-[4/5] flex-col justify-between rounded-2xl border border-black/10 p-4"
                   style={{ backgroundColor: c.hex, color: readableOn(c.hex) }}
                 >
-                  <span className="text-sm font-semibold">{c.name}</span>
-                  <span className="font-mono text-xs uppercase opacity-80">{c.hex}</span>
+                  <div>
+                    <p className="text-sm font-semibold">{c.name}</p>
+                    <p className="mt-0.5 font-mono text-xs uppercase opacity-80">{c.hex}</p>
+                  </div>
+                  {c.role && <p className="text-xs leading-snug opacity-80">{c.role}</p>}
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </Container>
+      );
+
+    case "specimens":
+      return (
+        <Container className="py-3 sm:py-4">
+          {(block.heading || block.body) && (
+            <div className="mb-8 max-w-3xl pt-6">
+              <BlockHeading block={block} />
+              <div className="mt-5">
+                <Body body={block.body} />
+              </div>
+            </div>
+          )}
+          <div className="grid gap-3 sm:gap-4 md:grid-cols-3">
+            {block.specimens?.map((t, i) => (
+              <Reveal key={t.name} delay={0.05 * i}>
+                <div className="flex h-full flex-col justify-between rounded-[1.75rem] bg-[#12110f] p-6 text-[#fff5e3] sm:p-8">
+                  <p
+                    className="text-7xl leading-none sm:text-8xl"
+                    style={{ fontFamily: t.family, fontWeight: t.weight }}
+                  >
+                    Aa
+                  </p>
+                  <div className="mt-10">
+                    <p
+                      className="text-xl leading-snug sm:text-2xl"
+                      style={{ fontFamily: t.family, fontWeight: t.weight }}
+                    >
+                      {t.sample}
+                    </p>
+                    <p className="mt-4 text-sm font-semibold">{t.name}</p>
+                    <p className="text-sm opacity-70">{t.role}</p>
+                  </div>
                 </div>
               </Reveal>
             ))}
