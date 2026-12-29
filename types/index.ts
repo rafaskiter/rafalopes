@@ -59,7 +59,9 @@ export type CaseBlockLayout =
   | "quote"
   | "metrics"
   | "list"
-  | "icons";
+  | "icons"
+  | "panel"
+  | "palette";
 
 /** Bloco genérico de conteúdo de um case — renderizado pelos componentes de case. */
 export interface CaseBlock {
@@ -74,6 +76,14 @@ export interface CaseBlock {
   quote?: { text: string; author?: string };
   /** Caminhos de SVGs (em /public) para o layout "icons". */
   icons?: string[];
+  /** Layout "panel": cartão colorido com texto de um lado e mídia do outro. */
+  panel?: {
+    tone: string;
+    mediaPosition?: "right" | "below";
+    chips?: string[];
+  };
+  /** Layout "palette": cores da marca. */
+  palette?: { name: string; hex: string }[];
 }
 
 export interface Project {

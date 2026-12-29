@@ -2,7 +2,7 @@ import type { CaseBlock as CaseBlockType, Category, Locale } from "@/types";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/motion/reveal";
 import { CaseMedia } from "@/components/case/case-media";
-import { cn } from "@/lib/utils";
+import { cn, readableOn } from "@/lib/utils";
 
 function BlockHeading({ block }: { block: CaseBlockType }) {
   if (!block.eyebrow && !block.heading) return null;
@@ -228,6 +228,116 @@ export function CaseBlock({
                 <div className="flex aspect-square items-center justify-center rounded-lg border border-line bg-bg-elevated p-3">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={icon} alt="" className="h-full w-full object-contain" />
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </Container>
+      );
+
+    case "panel": {
+      const tone = block.panel?.tone ?? "#ffffff";
+      const ink = readableOn(tone);
+      const below = block.panel?.mediaPosition === "below";
+      const chips = block.panel?.chips;
+      const images = (
+        <div
+          className={cn(
+            "flex min-w-0 items-end justify-center gap-3 sm:gap-5",
+            below && "mt-10",
+          )}
+        >
+          {media.map((m) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={m.seed}
+              src={m.src}
+              alt={m.alt ?? ""}
+              loading="lazy"
+              className={cn(
+                "h-auto min-w-0 flex-1",
+                m.fit === "cover" ? "rounded-2xl sm:rounded-3xl" : "",
+                media.length === 1 && !below && "max-w-md lg:max-w-none",
+              )}
+            />
+          ))}
+        </div>
+      );
+      return (
+        <Container className="py-3 sm:py-4">
+          <Reveal>
+            <div
+              className="overflow-hidden rounded-[2rem] p-6 sm:rounded-[2.5rem] sm:p-10 lg:p-14"
+              style={{ backgroundColor: tone, color: ink }}
+            >
+              <div
+                className={cn(
+                  !below && "grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14",
+                )}
+              >
+                <div className={cn("min-w-0", below && "max-w-3xl")}>
+                  {block.eyebrow && (
+                    <p className="mb-4 text-xs font-bold uppercase tracking-[0.18em] opacity-70">
+                      {block.eyebrow}
+                    </p>
+                  )}
+                  {block.heading && (
+                    <h2 className="font-display text-balance text-4xl leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl">
+                      {block.heading}
+                    </h2>
+                  )}
+                  {block.body?.map((p, i) => (
+                    <p key={i} className="mt-5 text-pretty text-lg opacity-80 sm:text-xl">
+                      {p}
+                    </p>
+                  ))}
+                  {chips && (
+                    <ul className="mt-6 flex flex-wrap gap-2">
+                      {chips.map((c) => (
+                        <li
+                          key={c}
+                          className="rounded-full border px-4 py-1.5 text-sm font-semibold"
+                          style={{ borderColor: ink === "#0a0a0a" ? "rgba(10,10,10,0.35)" : "rgba(255,255,255,0.4)" }}
+                        >
+                          {c}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {block.list && (
+                    <ul className="mt-8 space-y-5">
+                      {block.list.map((item) => (
+                        <li key={item.title}>
+                          <p className="font-display text-2xl leading-tight">{item.title}</p>
+                          {item.description && (
+                            <p className="mt-1 opacity-75">{item.description}</p>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+                {!below && images}
+              </div>
+              {below && images}
+            </div>
+          </Reveal>
+        </Container>
+      );
+    }
+
+    case "palette":
+      return (
+        <Container className="py-3 sm:py-4">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
+            {block.palette?.map((c, i) => (
+              <Reveal key={c.hex} delay={0.04 * i}>
+                <div
+                  className="flex aspect-[4/5] flex-col justify-between rounded-2xl border border-black/10 p-4 sm:aspect-square"
+                  style={{ backgroundColor: c.hex, color: readableOn(c.hex) }}
+                >
+                  <span className="text-sm font-semibold">{c.name}</span>
+                  <span className="font-mono text-xs uppercase opacity-80">{c.hex}</span>
                 </div>
               </Reveal>
             ))}

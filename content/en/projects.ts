@@ -18,7 +18,7 @@ export const projects: Project[] = [
     summary:
       "A visual diary app: one selfie a day that, over time, becomes a timelapse of your own story.",
     intro:
-      "Time passes and we change little by little, without noticing. FaceLapse turns a simple gesture into a record of who you were and who you are becoming.",
+      "Your time. Your story. A selfie diary to see your own evolution, one day at a time.",
     role: ["Product Designer", "UX/UI Design", "Branding"],
     services: ["Product Strategy", "UX/UI Design", "Visual Identity", "iOS and Android App"],
     cover: {
@@ -39,33 +39,29 @@ export const projects: Project[] = [
     color: "#ff4e27",
     blocks: [
       {
-        id: "resumo",
-        layout: "text",
-        eyebrow: "Summary",
-        heading: "One photo. Every day.",
-        body: [
-          "FaceLapse is a personal visual diary. You take one selfie a day and, after months or years, turn that collection into a video that reveals what goes unnoticed in daily life.",
-          "This is a personal project, and I took it end to end: the product concept, the mobile experience and the visual identity.",
-        ],
-      },
-      {
         id: "ideia",
-        layout: "wide-media",
+        layout: "panel",
         eyebrow: "The idea",
         heading: "Time passes. You change.",
         body: [
-          "Changes happen slowly, so we rarely notice them. The proposal is simple: no transformation filters, just a memory of each moment.",
-          "The product encourages consistency and memory, never judgment of appearance. That is why the tone of voice is warm: “Your selfie today”, “Another day of your story”.",
+          "Changes happen little by little, and almost no one notices. FaceLapse turns a simple gesture into a record of who you were and who you are becoming.",
         ],
         media: [
-          {
-            seed: "facelapse-ideia",
-            src: "/cases/facelapse/ideia.png",
-            alt: "Board “Time passes. You change.”: a woman taking a selfie and three polaroids from days 1, 2 and 4",
-            ratio: "3/4",
-            fit: "contain",
-          },
+          { seed: "facelapse-selfie", src: "/cases/facelapse/selfie.png", alt: "A woman taking a selfie by the window", fit: "cover" },
         ],
+        panel: { tone: "#fff5e3" },
+      },
+      {
+        id: "uma-foto",
+        layout: "panel",
+        heading: "1 photo. Every day.",
+        body: [
+          "No transformation filters. Just a memory of each moment.",
+        ],
+        media: [
+          { seed: "facelapse-polaroids", src: "/cases/facelapse/polaroids-lilas.png", alt: "Three polaroids with selfies from days 1, 2 and 4", fit: "cover" },
+        ],
+        panel: { tone: "#b8a0ff" },
       },
       {
         id: "numeros",
@@ -78,90 +74,96 @@ export const projects: Project[] = [
       },
       {
         id: "identidade",
-        layout: "wide-media",
+        layout: "panel",
         eyebrow: "Visual identity",
-        heading: "A brand with life",
+        heading: "A brand with life.",
         body: [
-          "The direction is a friendly neobrutalism: flat shapes, high contrast and asymmetric cut-outs. The symbol is built from offset frames with a human eye at the center, and the geometry of the frame becomes the graphic language of the whole system.",
-          "The palette brings together the orange of the capture action, the black of outlines, the cream of surfaces and three supporting colors (lilac, lime and blue) to give the cards rhythm.",
+          "The geometry of the frame, the human gaze and contrast shape an identity that changes with you. The symbol is built from offset frames with an eye at the center, and the same cut-out becomes the graphic language of the whole system.",
         ],
         media: [
-          {
-            seed: "facelapse-identidade",
-            src: "/cases/facelapse/identidade.png",
-            alt: "FaceLapse identity: 3D symbol, logotype, typography and six-color palette",
-            ratio: "3/4",
-            fit: "contain",
-          },
+          { seed: "facelapse-marca", src: "/cases/facelapse/marca-3d.png", alt: "The FaceLapse symbol in 3D on a lime podium, next to polaroids", fit: "cover" },
         ],
+        panel: { tone: "#fff5e3" },
       },
       {
-        id: "captura-principios",
-        layout: "list",
-        eyebrow: "Capture",
-        heading: "Fewer steps, more presence",
-        list: [
-          {
-            title: "Face guide",
-            description: "An oval, an eye line and a vertical axis standardize the framing for a smooth timelapse.",
-          },
-          {
-            title: "Review before saving",
-            description: "“Use photo” or “Retake”. You can swap the selfie until the end of the same day.",
-          },
-          {
-            title: "No pressure",
-            description: "Photos from previous days cannot be replaced, and the interface never judges appearance.",
-          },
+        id: "paleta",
+        layout: "palette",
+        palette: [
+          { name: "Vermilion", hex: "#FF4E27" },
+          { name: "Ink Black", hex: "#12110F" },
+          { name: "Warm Cream", hex: "#FFF5E3" },
+          { name: "Electric Lilac", hex: "#B8A0FF" },
+          { name: "Acid Lime", hex: "#E6FA58" },
+          { name: "Sky Blue", hex: "#A9D5FB" },
         ],
       },
       {
         id: "captura",
-        layout: "wide-media",
-        media: [
-          {
-            seed: "facelapse-captura",
-            src: "/cases/facelapse/captura.png",
-            alt: "Capture flow: camera with face guide and the “Your selfie today” review screen",
-            ratio: "3/4",
-            fit: "contain",
-          },
+        layout: "panel",
+        eyebrow: "Capture experience",
+        heading: "Fewer steps. More presence.",
+        body: [
+          "From the first launch to the saved selfie, the flow was designed to fit into a routine.",
         ],
+        list: [
+          { title: "Align. Capture.", description: "The face guide standardizes the framing for a smooth timelapse." },
+          { title: "Your record, your choice.", description: "Check the selfie before saving. You can swap it until the end of the day." },
+        ],
+        media: [
+          { seed: "facelapse-camera", src: "/cases/facelapse/camera.png", alt: "The app camera with an oval face guide and eye line", fit: "cover" },
+          { seed: "facelapse-revisao", src: "/cases/facelapse/revisao.png", alt: "Review screen with Retake and Use photo buttons", fit: "contain" },
+        ],
+        panel: { tone: "#b8a0ff" },
       },
       {
         id: "habito",
-        layout: "wide-media",
+        layout: "panel",
         eyebrow: "Habit and memory",
-        heading: "What you live, stays",
+        heading: "25 days. And counting.",
         body: [
-          "A daily reminder at a time the person chooses keeps the routine going. The calendar shows the days lived, the history becomes a gallery and achievements celebrate progress, like First Frame, Week in Motion and 100 Frames.",
-          "The goal is a personal record, not a comparison with anyone.",
+          "A daily reminder, at a time you choose, helps keep the routine. The calendar shows the days lived and the badges celebrate progress.",
         ],
         media: [
-          {
-            seed: "facelapse-habito",
-            src: "/cases/facelapse/habito.png",
-            alt: "Home, achievements and history screens in calendar and grid views, with the 8:00 PM daily reminder",
-            ratio: "3/4",
-            fit: "contain",
-          },
+          { seed: "facelapse-home", src: "/cases/facelapse/home-conquistas.png", alt: "Home screen with today's selfie and the achievements screen", fit: "contain" },
         ],
+        panel: { tone: "#e6fa58", chips: ["First Frame", "Week in Motion", "One Month", "100 Frames"] },
+      },
+      {
+        id: "diario",
+        layout: "panel",
+        heading: "Your diary grows with you.",
+        body: [
+          "Revisit your selfies by date or in a visual gallery.",
+        ],
+        media: [
+          { seed: "facelapse-hist", src: "/cases/facelapse/historico.png", alt: "History in calendar and grid views", fit: "contain" },
+          { seed: "facelapse-polaroids-azul", src: "/cases/facelapse/polaroids-azul.png", alt: "Polaroids from days 2, 5 and 7", fit: "cover" },
+        ],
+        panel: { tone: "#a9d5fb" },
       },
       {
         id: "video",
-        layout: "wide-media",
+        layout: "panel",
         eyebrow: "Timelapse",
-        heading: "Years in seconds",
+        heading: "Years in seconds.",
         body: [
-          "You choose the photos and the length of the video: 15, 30, 45 or 60 seconds, split evenly across the selected selfies. Then you just save it to your phone or share it.",
+          "Choose the photos and the length. The duration is split evenly across the selfies, and then you just save or share.",
         ],
         media: [
+          { seed: "facelapse-criar", src: "/cases/facelapse/criar-video.png", alt: "Create video screen with photo and duration options", fit: "contain" },
+        ],
+        panel: { tone: "#fff5e3", chips: ["15 s", "30 s", "45 s", "60 s"] },
+      },
+      {
+        id: "video-pronto",
+        layout: "wide-media",
+        media: [
           {
-            seed: "facelapse-video",
-            src: "/cases/facelapse/video.png",
-            alt: "“Create video” screen with duration options and the “Your video is ready” screen",
-            ratio: "3/4",
-            fit: "contain",
+            seed: "facelapse-video-pronto",
+            src: "/cases/facelapse/video-pronto.png",
+            alt: "Photos in sequence next to the Your video is ready screen",
+            ratio: "21/9",
+            fit: "cover",
           },
         ],
       },
@@ -169,7 +171,7 @@ export const projects: Project[] = [
         id: "fecho",
         layout: "quote",
         quote: {
-          text: "Every selfie counts, but progress is in no hurry.",
+          text: "A personal record, not a comparison.",
         },
       },
     ],
